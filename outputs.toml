@@ -3,7 +3,7 @@
 # values in an including file override every include.
 
 [output."BOE 0x08DF Unknown"]
-enabled = false
+enabled = true
 position = [0, 0]
 scale = 1
 

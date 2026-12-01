@@ -85,3 +85,7 @@ scroll_switches_tabs = true
 
 # Bấm chuột giữa lên nút Tab để đóng nhanh cửa sổ (middle_click_close = true)
 middle_click_closes = true
+
+[[scratchpad]]
+name = "first"
+layout.mode = "master"

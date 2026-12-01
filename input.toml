@@ -33,7 +33,7 @@ track_layout = "global"
 # ==============================================================================
 [input.focus]
 # Di chuột qua cửa sổ nào thì focus cửa sổ đó (follow_mouse = 1)
-follows_mouse = true
+follows_mouse = "always"
 
 # Di chuột qua cửa sổ sẽ đưa nó lên trên (hover_raises = true)
 hover_raises = true

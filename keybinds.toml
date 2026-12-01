@@ -115,10 +115,10 @@
 # ==============================================================================
 # 7. SCRATCHPAD (SPECIAL WORKSPACE)
 # ==============================================================================
-"Mod+I"           = "scratchpad-toggle"
-"Mod+Ctrl+I"      = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Ctrl+Space"  = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+I"           = "scratchpad-toggle first"
+"Mod+Ctrl+I"      = { action = "window-move-to-scratchpad first", repeat = false }
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad first", repeat = false }
+"Mod+Ctrl+Space"  = { action = "window-restore-from-scratchpad first", repeat = false }
 
 # ==============================================================================
 # 8. ĐIỀU KHIỂN CHUỘT (WL-KBPTR & SUBMAP YDOTOOL)
