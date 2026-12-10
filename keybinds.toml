@@ -28,7 +28,7 @@
 "Ctrl+Alt+Right" = { action = "spawn ~/.config/umbriel/scripts/rotate-output.sh 270", repeat = false }
 
 #Khởi đọng lại noctalia nếu như bị chết
-"Mod+Ctrl+B" = { action = "spawn sh -c 'pkill -x noctalia; setsid -f noctalia >/dev/null 2>&1'", repeat = false }
+"Mod+Ctrl+N" = { action = "spawn sh -c 'pkill -x noctalia; setsid -f noctalia >/dev/null 2>&1'", repeat = false }
 # ==============================================================================
 # 2. ĐỔI LAYOUT XOAY VÒNG (NATIVE ACTION)
 # ==============================================================================
@@ -159,10 +159,10 @@
 "Mod+Ctrl+S" = "spawn noctalia msg panel-toggle control-center"
 
 # Mở bảng Cài đặt tổng thể Noctalia Settings
-"Mod+Ctrl+Comma" = "spawn noctalia msg settings-toggle"
+"Mod+Ctrl+Period" = "spawn noctalia msg settings-toggle"
 
 # Mở lịch sử thông báo (Notification tab trong Control Center)
-"Mod+Ctrl+N" = "spawn noctalia msg panel-toggle control-center notifications"
+"Mod+Ctrl+Comma" = "spawn noctalia msg panel-toggle control-center notifications"
 
 # Đổi Dark Mode / Light Mode
 "Mod+Ctrl+D" = "spawn noctalia msg theme-mode-toggle"
@@ -187,6 +187,9 @@
 
 # Mở Pavucontrol điều chỉnh âm lượng nâng cao
 "Ctrl+Mod+V" = "spawn sh -c 'pgrep -x pavucontrol && pkill -x pavucontrol || pavucontrol -t 3'"
+
+# Mở/Tắt trình quản lý Bluetooth
+"Ctrl+Mod+B" = "spawn sh -c 'pgrep -x blueman-manager && pkill -x blueman-manager || blueman-manager'"
 
 # Khóa máy và tắt màn hình (DPMS)
 "XF86PowerOff" = { action = "spawn sh -c 'noctalia msg session lock && sleep 3 && umbriel msg dpms-off'", allow_when_locked = true }

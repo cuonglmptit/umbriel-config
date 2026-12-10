@@ -67,6 +67,12 @@ match.app_id = '^org[.]pulseaudio[.]pavucontrol$'
 default_floating = true
 default_floating_size = { width = 0.5, height = 0.6 }
 
+# Trình điều khiển blueman-manager
+[[window_rule]]
+match.app_id = '^blueman-manager$'
+default_floating = true
+default_floating_size = { width = 0.5, height = 0.6 }
+
 # Trình vẽ ảnh Pinta (Mở nổi, chiếm 80% màn hình)
 [[window_rule]]
 match.app_id = '^com.github.PintaProject.Pinta$'
