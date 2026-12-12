@@ -222,7 +222,7 @@
 # 3. Chụp riêng cửa sổ đang focus + Mở thanh Annotation
 "Alt+Print"   = { action = "spawn noctalia msg screenshot-window --annotate --copy-to-clipboard", repeat = false }
 
-[hot_corners.top_left]
+[hot_corners.bottom_left]
 enabled = true
 delay_ms = 500
 action = "overview-open"
