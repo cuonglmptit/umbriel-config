@@ -1,0 +1,11 @@
+*
+!*/
+
+# Chỉ giữ lại file cấu hình, script, mã nguồn và tài liệu
+!*.toml
+!*.sh
+!*.c
+!*.h
+!*.md
+!Makefile
+!.gitignore
