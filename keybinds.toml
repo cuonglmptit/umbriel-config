@@ -9,7 +9,7 @@
 "Mod+KP_Enter" = { action = "spawn kitty", repeat = false }
 "Mod+Y"        = { action = "spawn nautilus", repeat = false }
 "Mod+C"        = { action = "window-close", repeat = false }
-"Mod+Ctrl+M"   = { action = "session-quit", repeat = false }
+"Mod+Ctrl+Alt+Shift+M"   = { action = "session-quit", repeat = false }
 "Mod+Shift+C"  = { action = "config-reload", repeat = false }
 "Mod+O"        = { action = "overview-toggle", repeat = false }
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
