@@ -21,6 +21,5 @@ attach_modal_dialogs = true
 autostart = ["noctalia"]
 
 [input.cursor]
-theme = "volantes_light_cursors"
 size = 24
 hardware_cursor = true

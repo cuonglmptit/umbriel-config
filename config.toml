@@ -10,4 +10,5 @@ files = [
   "keybinds.toml",
   "rules.toml",
   "animation.toml",
+  "cursor-theme.toml",
 ]
